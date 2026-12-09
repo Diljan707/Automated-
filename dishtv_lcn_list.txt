@@ -360,7 +360,6 @@
 1195: PTC SIMRAN
 1196: News State Punjab Haryana Himachal
 1197: Khabrain Abhi Tak
-1200: Pratham News
 1201: Zee Marathi HD
 1202: Zee Marathi
 1204: Zee Yuva
