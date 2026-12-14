@@ -355,6 +355,7 @@
 1188: Balle Balle
 1190: Zee Punjab Haryana Himachal
 1191: PTC News
+1192: Skyama Daily Post News
 1193: News18 Punjab Haryana Himachal
 1194: India News Haryana
 1195: PTC SIMRAN
@@ -737,10 +738,9 @@
 3233: Goodness TV 
 3235: Powervision
 3237: Harvest TV
-4002: Skyama Daily Post News
 4005: Star Utsav Movies
 4006: India Daily Live
-4015: Manoranjan Movies
+4028: Manoranjan Movies
 4043: Republic TV
 4064: R. Bangla
 4065: Living India News
