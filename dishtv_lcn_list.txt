@@ -740,7 +740,7 @@
 3237: Harvest TV
 4005: Star Utsav Movies
 4006: India Daily Live
-4028: Manoranjan Movies
+4017: Manoranjan Movies
 4043: Republic TV
 4064: R. Bangla
 4065: Living India News
