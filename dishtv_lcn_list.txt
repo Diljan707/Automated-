@@ -89,7 +89,6 @@
 380: Sony Max 1
 381: Star Gold Select HD
 382: Star Gold Select
-411: B4U Kadak
 416: Sony Max 1
 420: Big Magic
 422: Sony Wah
@@ -97,7 +96,6 @@
 454: MTV HD
 455: MTV
 457: MTV
-459: B4U Music
 461: 9X M
 463: EPIC Music
 464: 9X M
@@ -273,7 +271,7 @@
 897: CNN News 18
 899: Mirror Now
 901: India Today
-903: Zee Zest
+903: UNITE8 SPORTS 3
 911: CNN INTL
 913: BBC World News
 915: Russia Today
@@ -284,7 +282,7 @@
 931: CNBC TV18
 933: ET Now
 934: CNBC Prime HD
-953: Zee Zest
+953: UNITE8 SPORTS 3
 955: Pogo
 956: History TV18 HD
 957: History TV 18
@@ -484,7 +482,6 @@
 1554: Bhojpuri Cinema
 1555: ZEE BIOSKOPE
 1556: EPIC bhojpuri
-1560: B4U Bhojpuri
 1565: DD BIHAR
 1573: Sangeet Bhojpuri
 1575: Zee Bihar Jharkhand
@@ -745,3 +742,6 @@
 4064: R. Bangla
 4065: Living India News
 4066: Bharat Express
+4074: B4U Movies
+4076: B4U music
+4079: B4U Bhojpuri
